@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Dean Mark C. Ochavillo | Portfolio Website</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <b>Dean Mark C. Ochavillo</b
+      ><button
+        id="bg"
+        class="burger"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <div id="links">
+        <a href="#about">About</a><a href="#skills">Skills</a
+        ><a href="#projects">Projects</a><a href="#education">Education</a
+        ><a href="#certifications">Certifications</a
+        ><a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <section class="hero" id="home">
+      <img
+        src="profile.jpg"
+        alt="Portrait of Dean Mark C. Ochavillo in graduation toga"
+      />
+      <div>
+        <p class="tag">Hello, I'm</p>
+        <h1>Dean Mark C. Ochavillo</h1>
+        <p>
+          IT Student &amp; Aspiring Web Developer. I enjoy turning ideas into
+          clean, useful websites.
+        </p>
+        <a class="btn" href="#projects">View Projects</a
+        ><a class="btn o" href="#contact">Contact Me</a>
+      </div>
+    </section>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am an Information Technology student from Butuan City, Caraga,
+        Philippines. A HUMSS senior high graduate, I bring strong communication
+        skills and creativity into technology. I am passionate about web
+        development and continuous learning, and this portfolio showcases the
+        skills and projects I have built so far.
+      </p>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="skill"><span>HTML5</span><span>85%</span></div>
+          <div class="bar"><i style="width: 85%"></i></div>
+          <div class="skill"><span>CSS3</span><span>80%</span></div>
+          <div class="bar"><i style="width: 80%"></i></div>
+          <div class="skill"><span>JavaScript</span><span>65%</span></div>
+          <div class="bar"><i style="width: 65%"></i></div>
+          <div class="skill">
+            <span>Responsive Design</span><span>75%</span>
+          </div>
+          <div class="bar"><i style="width: 75%"></i></div>
+        </div>
+        <div class="card">
+          <h3>Tools</h3>
+          <span class="chip">VS Code</span
+          ><span class="chip">Git &amp; GitHub</span
+          ><span class="chip">Figma</span
+          ><span class="chip">Chrome DevTools</span>
+          <h3 style="margin-top: 18px">Soft Skills</h3>
+          <span class="chip">Communication</span
+          ><span class="chip">Teamwork</span
+          ><span class="chip">Problem Solving</span>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <a
+          class="card project-card"
+          href="https://boardly-website.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <h3>Boardly</h3>
+          <p>
+            A boarding house management system website for managing rooms,
+            tenants and payments in one place.
+          </p>
+          <span class="chip">Web Development</span><span class="chip">HTML</span
+          ><span class="chip">CSS</span><span class="chip">JavaScript</span>
+          <span class="visit">View Website &rarr;</span>
+        </a>
+        <a
+          class="card project-card"
+          href="https://www.figma.com/design/HWN4RGZ1SlBAzw1bjpgMZs"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <h3>PrimaNest</h3>
+          <p>
+            A UI/UX design project with screens and a clickable prototype made
+            in Figma.
+          </p>
+          <span class="chip">UI/UX Design</span><span class="chip">Figma</span
+          ><span class="chip">Prototype</span>
+          <span class="visit">View Prototype &rarr;</span>
+        </a>
+      </div>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <div class="tl">
+        <div>
+          <b>Bachelor of Science in Information Technology</b><br /><small
+            >Caraga State University &bull; 2025 – Present</small
+          >
+        </div>
+        <div>
+          <b>Senior High School, HUMSS Strand</b><br /><small
+            >Nasipit National Vocational School &bull; Graduated</small
+          >
+        </div>
+        <div>
+          <b>Elementary Education</b><br /><small
+            >Amontay Elementary School &bull; Graduated</small
+          >
+        </div>
+      </div>
+    </section>
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="grid cert-grid">
+        <div class="card">
+          <img
+            src="certificates/html-certificate.jpg"
+            alt="Introduction to HTML certificate"
+          />
+          <h3>Introduction to HTML</h3>
+          <p>SoloLearn &bull; Issued 06 October, 2026</p>
+        </div>
+        <div class="card">
+          <img
+            src="certificates/css-certificate.jpg"
+            alt="Introduction to CSS certificate"
+          />
+          <h3>Introduction to CSS</h3>
+          <p>SoloLearn &bull; Issued 18 October, 2026</p>
+        </div>
+        <div class="card">
+          <img
+            src="certificates/javascript-certificate.jpg"
+            alt="Introduction to JavaScript certificate"
+          />
+          <h3>Introduction to JavaScript</h3>
+          <p>SoloLearn &bull; Issued 18 October, 2026</p>
+        </div>
+      </div>
+    </section>
+    <div id="lightbox" class="lightbox">
+      <button class="lb-btn lb-close" id="lbClose" aria-label="Close">
+        &times;
+      </button>
+      <button
+        class="lb-btn lb-prev"
+        id="lbPrev"
+        aria-label="Previous certificate"
+      >
+        &#10094;
+      </button>
+      <figure>
+        <img alt="Certificate preview" />
+        <figcaption id="lbCaption"></figcaption>
+      </figure>
+      <button class="lb-btn lb-next" id="lbNext" aria-label="Next certificate">
+        &#10095;
+      </button>
+    </div>
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="grid" style="margin-bottom: 28px">
+        <div class="card">
+          <h3>📧 Email</h3>
+          <p>
+            <a href="mailto:ochavillodeanmark@gmail.com" style="color: #000"
+              >ochavillodeanmark@gmail.com</a
+            >
+          </p>
+        </div>
+        <div class="card">
+          <h3>📱 Phone</h3>
+          <p>
+            <a href="tel:+639307160320" style="color: #000">0930 716 0320</a>
+          </p>
+        </div>
+        <div class="card">
+          <h3>📍 Location</h3>
+          <p>Butuan City, Philippines</p>
+        </div>
+      </div>
+      <form id="f">
+        <input id="n" placeholder="Your name" required /><input
+          id="e"
+          type="email"
+          placeholder="Your email"
+          required
+        /><textarea id="m" rows="4" placeholder="Message" required></textarea
+        ><button class="btn" type="submit">Send Message</button>
+        <div id="msg"></div>
+      </form>
+    </section>
+    <footer>&copy; 2026 Dean Mark C. Ochavillo. All rights reserved.</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
